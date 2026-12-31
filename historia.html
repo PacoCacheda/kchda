@@ -41,7 +41,6 @@
 const b=document.getElementById('idioma'),es=document.getElementById('es'),en=document.getElementById('en');
 function pon(l){es.hidden=l!=='es';en.hidden=l!=='en';document.documentElement.lang=l;b.textContent=l==='es'?'English':'Español';b.lang=l==='es'?'en':'es'}
 b.onclick=()=>pon(es.hidden?'es':'en');
-if(!(navigator.language||'es').startsWith('es')&&(navigator.language||'').startsWith('en'))pon('en');
 </script>
 </body>
 </html>
